@@ -20,7 +20,7 @@ Accepted by every command, anywhere on the line.
 | `--quiet`, `-q` | Suppress informational output. |
 | `--json` | Print the result as JSON. |
 | `--help`, `-h` | Show the help of the command. |
-| `--version` | Print the version (`webpulse 0.1.0`). |
+| `--version` | Print the version (`webpulse 0.2.0`). |
 
 ## Exit codes
 
@@ -87,7 +87,7 @@ webpulse rollup [--user USER [--domain DOMAIN]] [--job [ID]]
 
 ### status
 
-Collection health: version, PHP, config path, the main paths, registry, accounts and domains, last
+Collection health: version, config path, the main paths, registry, accounts and domains, last
 collection and the lag of the newest log line, cron, pending hook flags, GeoIP and the last jobs.
 
 ```bash
